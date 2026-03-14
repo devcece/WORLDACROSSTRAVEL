@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>About World Across Travel</h1>
+<p>World Across Travel is a leading travel agency dedicated to providing unforgettable travel experiences. We specialize in creating personalized travel packages that cater to the unique preferences and interests of our clients. Our team of experienced travel experts is passionate about helping you explore the world and create lasting memories.</p>
+<p>Whether you're looking for a relaxing beach getaway, an adventurous mountain trek, or a cultural
+immersion in a vibrant city, we have the perfect travel package for you. We work with trusted partners around the globe to ensure that you receive the best service and value for your travel investment.</p>
+<p>At World Across Travel, we believe that travel is not just about visiting new places, but about connecting with different cultures, meeting new people, and creating meaningful experiences. We are committed to making your travel dreams a reality and providing you with exceptional customer service every step of the way.</p>
+<p>Thank you for choosing World Across Travel. We look forward to helping you plan your next unforgettable travel experience!</p>
+<h3>Our Mission</h3>
+<p>Our mission is to inspire and empower travelers to explore the world and create unforgettable experiences. We are dedicated to providing personalized travel services that cater to the unique preferences and interests of our clients, while also promoting sustainable and responsible travel practices.</p>
+<p>We strive to be a trusted partner for our clients, offering expert guidance and exceptional customer service to ensure that every travel experience is seamless, enjoyable, and memorable. Our goal is to help our clients discover the beauty and diversity of the world while fostering meaningful connections with different cultures and communities.</p>
+<p>At World Across Travel, we are passionate about travel and committed to making a positive impact on the world through responsible tourism. We believe that travel has the power to inspire, educate, and transform lives, and we are dedicated to helping our clients create unforgettable travel experiences that enrich their lives and the world around them.</p>     
+
+<h3>Our Values</h3>
+<p>At World Across Travel, we are guided by a set of core values that shape our approach to travel and customer service. These values include:</p>
+<ul>
+    <li><strong>Customer-Centricity:</strong> We prioritize our clients' needs and preferences, providing personalized travel services that cater to their unique interests and desires.</li>
+    <li><strong>Integrity:</strong> We conduct our business with honesty, transparency, and ethical practices, building trust with our clients and partners.</li>
+    <li><strong>Passion for Travel:</strong> We are passionate about travel and dedicated to helping our clients explore the world and create unforgettable experiences.</li>
+    <li><strong>Sustainability:</strong> We are committed to promoting sustainable and responsible travel practices that minimize our impact on the environment and support local communities.</li>
+    <li><strong>Excellence:</strong> We strive for excellence in everything we do, from the quality of our travel services to the level of customer service we provide.</li>
+</ul>
+<p>These values are at the heart of our mission to inspire and empower travelers to explore the
+world and create unforgettable experiences. We are dedicated to upholding these values in all aspects of our business and providing our clients with exceptional travel experiences that align with our core principles.</p>
+
+<p>{{ title }}</p>
+<p>{{ content }}</p>
+<p>{{ list }}</p>
+<ul>
+    {% for item in list %}
+    <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+{% endblock %} 
+

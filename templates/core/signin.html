@@ -1,0 +1,6 @@
+<form action="." method="post">{{ form.as_p }}
+    {% csrf_token %}
+    <button type="submit">Sign In</button>
+</form>
+
+    <p style="color: blue;">{{ current_user.username }}</p>
